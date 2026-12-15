@@ -1,4 +1,4 @@
-# [셀 13] 지역 통계를 내놓는 MCP 서버 (수업용 가짜 데이터)
+# [셀 13] 지역 통계를 내놓는 MCP 서버 (수업용 가짜 데이터) 
 from fastmcp import FastMCP
 
 mcp = FastMCP("도시 통계 서버")
